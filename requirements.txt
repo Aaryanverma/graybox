@@ -1,6 +1,6 @@
 pyyaml>=6.0
 requests>=2.31
-litellm==1.93.0
+litellm==1.100.4
 tenacity==9.1.2
 python-dotenv==1.2.2
 readchar==4.2.2
